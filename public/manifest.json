@@ -4,7 +4,7 @@
   "description": "מסלול הטיול המלא לתאילנד: טיסות, מלונות, מפה ותשלומים",
   "lang": "he",
   "dir": "rtl",
-  "start_url": "index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
